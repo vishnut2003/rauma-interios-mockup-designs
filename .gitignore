@@ -1,0 +1,5 @@
+# Client documents (proposal, MoU with commercials, client inputs). Kept out of git.
+project-details/
+
+# Raw downloads (stock photos before compression)
+temp/
