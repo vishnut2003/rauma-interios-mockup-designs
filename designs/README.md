@@ -16,10 +16,10 @@ These appear on both directions. Real values come from the client (MoU clause 7)
 | Demo value | Where it appears | Replace with |
 |---|---|---|
 | Brand shown as the text wordmark "RAUMA / INTERIOR" | Header, footer, favicon "R" | Client's logo files and confirmed brand name |
-| Phone and WhatsApp `+91 98765 43210` | V1 top bar, V2 header, visit section, footer, mobile bar, every WhatsApp button | Real phone and WhatsApp numbers |
+| Phone and WhatsApp `+91 98765 43210` | V2 header, visit section, footer, mobile bar, every WhatsApp button | Real phone and WhatsApp numbers |
 | Email `hello@raumainterior.com` | Visit section, footer | Real email |
 | Address "Plot 14, Main Ring Road, Industrial Area Phase 2" and the "Main Ring Road" map label | Visit section, map, footer | Real address and a Google Maps embed |
-| Timings "Mon–Sat, 10:00 am – 7:30 pm; Sunday by appointment" | V1 top bar, V2 hero footer, centre section, visit section, footer | Real timings |
+| Timings "Mon–Sat, 10:00 am – 7:30 pm; Sunday by appointment" | V2 hero footer, centre section, visit section, footer | Real timings |
 | "Free parking", "right outside the centre" | Centre section, visit section, V2 hero footer | Real parking details |
 | "15+ years" making modular interiors | V1 trust strip, V2 numbers strip | Real years in the trade |
 | "2,500+ homes" delivered | V1 trust strip, V2 numbers strip | Real count |

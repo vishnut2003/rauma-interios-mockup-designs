@@ -110,7 +110,7 @@ Rules:
 
 Both carry the same content and the same header and footer markup; only the look and layout differ.
 
-- **V1 "Warm Atelier"** (`designs/v1/`): light and editorial. Ivory `#F5F0E8`, walnut `#2B2420`, bronze `#A87B4F` (buttons use `#8A6239` for contrast), sand `#EADFCF`. Cormorant Garamond headings, Manrope body. Top bar, photo hero, tall service cards, magazine project grid, large pull-quote review.
+- **V1 "Warm Atelier"** (`designs/v1/`): light and editorial. Ivory `#F5F0E8`, walnut `#2B2420`, bronze `#A87B4F` (buttons use `#8A6239` for contrast), sand `#EADFCF`. Cormorant Garamond headings, Manrope body. No top bar; a fixed transparent header over a full-screen photo hero turns solid ivory on scroll; tall service cards, magazine project grid, large pull-quote review.
 - **V2 "Graphite Showroom"** (`designs/v2/`): dark and modern. Graphite `#15171A`, aluminium `#C9CED4`, champagne `#C6A46C`, light bands `#F2F2F0`. Outfit headings, Inter body. Fixed transparent header, video hero (`images/hero-loop.mp4`, V2 only) with a quick-book card, numbers strip, bento services, aluminium vs plywood tabs, machine vs hand-pressed table, scrolling projects row.
 - Once the client picks one, build every other page in that folder only. The other stays for reference. If the client asks to combine them, record exactly what in `designs/feedback.md` before changing anything.
 
