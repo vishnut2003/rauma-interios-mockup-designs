@@ -12,6 +12,10 @@
     toggles.forEach((b) => b.setAttribute('aria-expanded', String(open)));
   };
   toggles.forEach((btn) => btn.addEventListener('click', () => setMenu(!body.classList.contains('menu-open'))));
+  /* A tap outside the open menu panel (on the dimmed page) closes it */
+  document.addEventListener('click', (e) => {
+    if (body.classList.contains('menu-open') && !e.target.closest('.nav, [data-menu-toggle]')) setMenu(false);
+  });
   document.querySelectorAll('.nav a[href^="#"]').forEach((a) => a.addEventListener('click', () => setMenu(false)));
   /* A click inside a dropdown closes it (otherwise the focused link keeps it open on desktop) */
   document.querySelectorAll('.nav-menu a').forEach((a) => a.addEventListener('click', () => {
