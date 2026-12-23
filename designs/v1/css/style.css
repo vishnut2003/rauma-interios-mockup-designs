@@ -268,8 +268,8 @@ body.menu-open .menu-btn .ic-close { display: block; }
 
 /* Scroll reveal (main.js adds .has-reveal, then .is-in as each block enters the view) */
 @keyframes reveal-up { from { opacity: 0; transform: translateY(26px); } to { opacity: 1; transform: none; } }
-.has-reveal [data-reveal]:not([data-reveal="stagger"]), .has-reveal [data-reveal="stagger"] > * { opacity: 0; }
-.has-reveal [data-reveal].is-in:not([data-reveal="stagger"]), .has-reveal [data-reveal="stagger"].is-in > * { animation: reveal-up .8s var(--ease) both; }
+.has-reveal [data-reveal]:not([data-reveal="stagger"]):not(.is-in), .has-reveal [data-reveal="stagger"]:not(.is-in) > * { opacity: 0; }
+.has-reveal [data-reveal].is-in:not([data-reveal="stagger"]), .has-reveal [data-reveal="stagger"].is-in > * { animation: reveal-up .8s var(--ease) backwards; }
 .has-reveal [data-reveal="stagger"].is-in > :nth-child(2) { animation-delay: .08s; }
 .has-reveal [data-reveal="stagger"].is-in > :nth-child(3) { animation-delay: .16s; }
 .has-reveal [data-reveal="stagger"].is-in > :nth-child(4) { animation-delay: .24s; }

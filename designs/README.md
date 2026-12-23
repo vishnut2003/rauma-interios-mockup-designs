@@ -19,8 +19,8 @@ These appear on both directions. Real values come from the client (MoU clause 7)
 | Phone and WhatsApp `+91 98765 43210` | V2 header, visit section, footer, mobile bar, every WhatsApp button | Real phone and WhatsApp numbers |
 | Email `hello@raumainterior.com` | Visit section, footer | Real email |
 | Address "Plot 14, Main Ring Road, Industrial Area Phase 2" and the "Main Ring Road" map label | Visit section, map, footer | Real address and a Google Maps embed |
-| Timings "Mon–Sat, 10:00 am – 7:30 pm; Sunday by appointment" | V2 hero footer, centre section, visit section, footer | Real timings |
-| "Free parking", "right outside the centre" | Centre section, visit section, V2 hero footer | Real parking details |
+| Timings "Mon–Sat, 10:00 am – 7:30 pm; Sunday by appointment" | V2 quick-book card, centre section, visit section, footer | Real timings |
+| "Free parking", "right outside the centre" | Centre section, visit section, V2 quick-book card | Real parking details |
 | "15+ years" making modular interiors | V1 trust strip, V2 numbers strip | Real years in the trade |
 | "2,500+ homes" delivered | V1 trust strip, V2 numbers strip | Real count |
 | "Up to 10 years" warranty on boards and carcasses, "1 year on installation" | Trust/numbers strip, Why us, FAQ | Real warranty terms, including the aluminium partnership warranty |
@@ -46,8 +46,8 @@ All photos are from Pexels (free for commercial use). The ID is the number in `p
 |---|---|---|---|
 | `hero-warm.webp` | 35021550 | Spare (was the V1 hero until 23 Dec 2026) | — |
 | `hero-dark.webp` | 6903160 | Spare for V2 (not used on the page yet) | — |
-| `hero-atelier.webp` (V1 only) | — (AI-generated, supplied by WebSpider on 23 Dec 2026; not from Pexels, not written by `fetch_images.py`) | V1 hero and the V1 picker card | Client's own photo of the centre's kitchen display. It shows a kitchen that does not exist, so it must not go live |
-| `hero-loop.mp4` + `hero-loop-poster.webp` | video 29466032 | V2 hero video (played forward then back) | Short clip of the experience centre |
+| `hero-atelier.webp` (V1 and V2) | — (AI-generated, supplied by WebSpider on 23 Dec 2026; not from Pexels, not written by `fetch_images.py`) | V1 and V2 heroes and both picker cards | Client's own photo of the centre's kitchen display. It shows a kitchen that does not exist, so it must not go live |
+| `hero-loop.mp4` + `hero-loop-poster.webp` | video 29466032 | Spare (was the V2 hero video until 23 Dec 2026; to bring it back, swap the hero `<img class="hero-media">` for a `<video class="hero-media" autoplay muted loop playsinline>`) | Short clip of the experience centre |
 | `kitchen-wood.webp` | 30857234 | Modular kitchens card or tile | Client's wood-based kitchen |
 | `kitchen-aluminium.webp` | 32177980 | Aluminium feature, V2 Kitchens menu | Client's aluminium kitchen display |
 | `wardrobe.webp` | 37797447 | Wardrobes card or tile | Client's wardrobe |
