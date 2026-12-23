@@ -44,8 +44,9 @@ All photos are from Pexels (free for commercial use). The ID is the number in `p
 
 | File (in `images/`) | Pexels ID | Used for | Replace with |
 |---|---|---|---|
-| `hero-warm.webp` | 35021550 | V1 hero | Client's best kitchen or centre photo |
+| `hero-warm.webp` | 35021550 | Spare (was the V1 hero until 23 Dec 2026) | — |
 | `hero-dark.webp` | 6903160 | Spare for V2 (not used on the page yet) | — |
+| `hero-atelier.webp` (V1 only) | — (AI-generated, supplied by WebSpider on 23 Dec 2026; not from Pexels, not written by `fetch_images.py`) | V1 hero and the V1 picker card | Client's own photo of the centre's kitchen display. It shows a kitchen that does not exist, so it must not go live |
 | `hero-loop.mp4` + `hero-loop-poster.webp` | video 29466032 | V2 hero video (played forward then back) | Short clip of the experience centre |
 | `kitchen-wood.webp` | 30857234 | Modular kitchens card or tile | Client's wood-based kitchen |
 | `kitchen-aluminium.webp` | 32177980 | Aluminium feature, V2 Kitchens menu | Client's aluminium kitchen display |
