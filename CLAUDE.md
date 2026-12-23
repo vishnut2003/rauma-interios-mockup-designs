@@ -71,7 +71,7 @@ Planned visitor path: finds a service page on Google → sees the Aditya Birla b
 ## The Aditya Birla partnership (the main thing that sets the client apart)
 
 Where it must appear:
-- **Home:** a badge in the hero and a point in "Why us".
+- **Home:** a badge in the hero and a point in "Why us". In V1 the hero badge (and the hero eyebrow) are hidden on phones under 768 px (user decision, 23 Dec 2026); on phones the partnership still shows in the aluminium section, "Why us", the mobile menu and the footer.
 - **Page 8:** a full page of its own.
 - **About:** a partner section with the certificate and logo.
 - **Kitchen overview (7), carcass materials (10) and gallery (23):** aluminium shown as an option, with a cross-link to page 8.

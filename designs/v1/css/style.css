@@ -570,13 +570,12 @@ body.menu-open .menu-btn .ic-close { display: block; }
   .hero { min-height: calc(100vh - 66px); min-height: calc(100svh - 66px); align-items: flex-end; } /* one view above the mobile bar */
   .hero::after { background: linear-gradient(0deg, rgba(28, 22, 18, .9) 0%, rgba(28, 22, 18, .62) 55%, rgba(28, 22, 18, .3) 100%); }
   .hero-inner { padding-top: 100px; padding-bottom: 32px; }
-  .hero .eyebrow { margin: 22px 0 14px; }
+  .hero .partner-pill, .hero .eyebrow { display: none; } /* phones: badge and eyebrow hidden in the hero (user decision, 23 Dec 2026) */
   .hero h1 { font-size: 42px; }
   .hero-lead { margin-top: 18px; font-size: 16px; }
   .hero-ctas { gap: 10px; margin-top: 26px; }
   .hero-ctas .btn { flex: 1 1 140px; padding: 0 14px; }
   .hero-play { display: none; }
-  .hero .eyebrow::before { display: none; }
   .trust-grid > div { padding: 22px 0 22px 16px; }
   .trust-grid > div:nth-child(odd) { padding-left: 0; border-left: 0; }
   .trust strong { font-size: 27px; }
