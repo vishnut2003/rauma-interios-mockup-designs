@@ -25,7 +25,7 @@ These appear on both directions. Real values come from the client (MoU clause 7)
 | "2,500+ homes" delivered | V1 trust strip, V2 numbers strip | Real count |
 | "Up to 10 years" warranty on boards and carcasses, "1 year on installation" | Trust/numbers strip, Why us, FAQ | Real warranty terms, including the aluminium partnership warranty |
 | Google rating "4.8 from 320+ reviews" | Reviews, V2 numbers strip | Real Google rating and count |
-| Reviews by "Neha & Arjun S.", "Ramesh K.", "Priya M." and the video review | Reviews section | **Real customer reviews. The sample reviews must never go live.** |
+| Reviews by "Neha & Arjun S.", "Ramesh K.", "Priya M." and the video review ("Video review · 1 min") | Reviews section | **Real customer reviews. The sample reviews must never go live.** |
 | "Starts at about ₹1.5 lakh" for a typical 2 BHK kitchen | FAQ | Real starting price, or remove the figure |
 | "3–4 weeks: 2–3 weeks in the factory, 2–4 days of fitting" | FAQ | Real timelines |
 | "Confirmed on WhatsApp within two working hours" | Booking forms | Real response promise |

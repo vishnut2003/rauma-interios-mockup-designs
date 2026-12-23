@@ -13,6 +13,13 @@
   };
   toggles.forEach((btn) => btn.addEventListener('click', () => setMenu(!body.classList.contains('menu-open'))));
   document.querySelectorAll('.nav a[href^="#"]').forEach((a) => a.addEventListener('click', () => setMenu(false)));
+  /* A click inside a dropdown closes it (otherwise the focused link keeps it open on desktop) */
+  document.querySelectorAll('.nav-menu a').forEach((a) => a.addEventListener('click', () => {
+    a.blur();
+    const item = a.closest('.nav-item');
+    item?.classList.remove('is-open');
+    item?.querySelector('.nav-trigger')?.setAttribute('aria-expanded', 'false');
+  }));
   document.addEventListener('keydown', (e) => {
     if (e.key !== 'Escape') return;
     setMenu(false);
@@ -33,6 +40,18 @@
   document.addEventListener('click', (e) => {
     if (!e.target.closest('.nav-item')) items.forEach((i) => i.classList.remove('is-open'));
   });
+
+  /* Scroll reveal: blocks marked [data-reveal] fade up as they enter the view (V1 uses it) */
+  const reveals = document.querySelectorAll('[data-reveal]');
+  if (reveals.length && 'IntersectionObserver' in window) {
+    document.documentElement.classList.add('has-reveal');
+    const io = new IntersectionObserver((entries) => entries.forEach((en) => {
+      if (!en.isIntersecting) return;
+      en.target.classList.add('is-in');
+      io.unobserve(en.target);
+    }), { rootMargin: '0px 0px -6% 0px', threshold: 0.06 });
+    reveals.forEach((el) => io.observe(el));
+  }
 
   /* Header state once the page scrolls */
   const header = document.querySelector('.site-header');

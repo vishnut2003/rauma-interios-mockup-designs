@@ -108,9 +108,9 @@ Rules:
 
 ### The two home page directions (22 Dec 2026, awaiting the client's choice)
 
-Both carry the same content and the same header and footer markup; only the look and layout differ.
+Both carry the same content and the same footer markup. On 23 Dec 2026 the user moved work to V1: its header now differs from V2 (no top bar; desktop dropdowns with a section label, one-line link descriptions and a photo card; descriptions and cards are hidden in the mobile menu). V2 is unchanged.
 
-- **V1 "Warm Atelier"** (`designs/v1/`): light and editorial. Ivory `#F5F0E8`, walnut `#2B2420`, bronze `#A87B4F` (buttons use `#8A6239` for contrast), sand `#EADFCF`. Cormorant Garamond headings, Manrope body. No top bar; a fixed transparent header over a full-screen photo hero turns solid ivory on scroll; tall service cards, magazine project grid, large pull-quote review.
+- **V1 "Warm Atelier"** (`designs/v1/`): light and editorial. Ivory `#F5F0E8`, walnut `#2B2420`, bronze `#A87B4F` (buttons use `#8A6239` for contrast), sand `#EADFCF`. Cormorant Garamond headings, Manrope body. No top bar; a fixed transparent header over a full-screen photo hero (entrance motion, walkthrough link, frosted trust band) turns solid ivory on scroll. Below it (23 Dec 2026): two-column section heads, full-photo service cards, aluminium benefit tiles, a dark "Why Rauma" band over the factory photo, a centre photo mosaic, a five-column project mosaic, a rating card with paired quotes, a photo-backed trade band, card-style FAQ with a WhatsApp help card and a compact booking form. Sections fade up on scroll ([data-reveal] + main.js). Section padding is height-aware so each home section fits one desktop screen (checked at 1536x735, 1366x657 and 1920x960).
 - **V2 "Graphite Showroom"** (`designs/v2/`): dark and modern. Graphite `#15171A`, aluminium `#C9CED4`, champagne `#C6A46C`, light bands `#F2F2F0`. Outfit headings, Inter body. Fixed transparent header, video hero (`images/hero-loop.mp4`, V2 only) with a quick-book card, numbers strip, bento services, aluminium vs plywood tabs, machine vs hand-pressed table, scrolling projects row.
 - Once the client picks one, build every other page in that folder only. The other stays for reference. If the client asks to combine them, record exactly what in `designs/feedback.md` before changing anything.
 
